@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Esla Media — Digital Marketing Agency</title>
+  <meta name="description" content="Esla Media — Innovative marketing strategies that attract customers, boost sales, and position your brand as a market leader." />
+  <!-- Tailwind via CDN (for prototype) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root{
+      --esla-blue-1: #0046C6;
+      --esla-blue-2: #007BFF;
+      --esla-blue-3: #00B4FF;
+      --esla-dark: #0b0f13;
+    }
+    [data-theme='dark']{
+      background-color: var(--esla-dark);
+      color: #e6eefc;
+    }
+    .hero-bg {
+      background: linear-gradient(90deg, rgba(0,70,198,0.12), rgba(0,123,255,0.08) 50%, rgba(0,180,255,0.04));
+      backdrop-filter: blur(2px);
+    }
+  </style>
+</head>
+<body class="antialiased text-gray-900 dark:text-gray-100 bg-white dark:bg-[#071019]">
+  <!-- Header -->
+  <header class="fixed w-full z-40">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-4">
+        <div class="w-36" aria-hidden="true">
+          <img src="assets/esla_media_logo_modern_3d.svg" alt="Esla Media logo" class="w-full h-auto" />
+        </div>
+        <nav class="hidden md:flex gap-6 items-center text-sm font-medium text-slate-700 dark:text-slate-200">
+          <a href="#home" class="hover:underline">Home</a>
+          <a href="#about" class="hover:underline">About</a>
+          <a href="#services" class="hover:underline">Services</a>
+          <a href="#reports" class="hover:underline">Reports</a>
+          <a href="#contact" class="hover:underline">Contact</a>
+        </nav>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <button id="langToggle" aria-label="Switch language" class="p-2 rounded-md hover:bg-slate-100 dark:hover:bg-slate-800">
+          EN / AR
+        </button>
+        <button id="themeToggle" aria-label="Toggle dark mode" class="p-2 rounded-md hover:bg-slate-100 dark:hover:bg-slate-800">
+          🌓
+        </button>
+        <a href="#contact" class="hidden md:inline-flex items-center gap-2 px-4 py-2 rounded-md bg-gradient-to-r from-[#0056D6] to-[#00B4FF] text-white shadow-md">Request a Quote <span aria-hidden>📄</span></a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero (fullscreen) -->
+  <main id="home" class="pt-24">
+    <section class="min-h-screen hero-bg flex items-center">
+      <div class="max-w-7xl mx-auto px-6 w-full flex gap-12 items-center">
+        <div class="w-1/2 max-w-2xl">
+          <h1 class="text-5xl font-extrabold leading-tight mb-4">We Grow Your Brand Digitally</h1>
+          <p class="text-lg mb-6">Innovative marketing strategies that attract customers, boost sales, and position your brand as a market leader.</p>
+          <div class="flex gap-4">
+            <a href="#contact" class="inline-flex items-center gap-2 px-6 py-3 rounded-lg text-white font-semibold bg-gradient-to-r from-[#0056D6] to-[#00B4FF] shadow-lg">Request a Quote <span>📄</span></a>
+            <a href="#contact" class="inline-flex items-center gap-2 px-6 py-3 rounded-lg border border-slate-200 dark:border-slate-700 font-semibold">Contact Us <span>✉️</span></a>
+          </div>
+        </div>
+
+        <div class="w-1/2 flex justify-center">
+          <img src="assets/hero_placeholder.svg" alt="Isometric office scene with robot" class="w-[560px] h-auto" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="py-20">
+      <div class="max-w-7xl mx-auto px-6">
+        <h2 class="text-3xl font-bold mb-6">Our Services</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="p-6 rounded-xl border border-slate-100 dark:border-slate-800 shadow-sm">
+            <h3 class="font-semibold mb-2">Social Media Marketing</h3>
+            <p class="text-sm">Targeted campaigns on Facebook, Instagram, LinkedIn and more to grow your audience.</p>
+          </div>
+          <div class="p-6 rounded-xl border border-slate-100 dark:border-slate-800 shadow-sm">
+            <h3 class="font-semibold mb-2">SEO Optimization</h3>
+            <p class="text-sm">Improve search rankings and attract customers actively looking for your services.</p>
+          </div>
+          <div class="p-6 rounded-xl border border-slate-100 dark:border-slate-800 shadow-sm">
+            <h3 class="font-semibold mb-2">Paid Advertising</h3>
+            <p class="text-sm">Data-driven ads on Google, Facebook and more to maximize ROI.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reports & Insights -->
+    <section id="reports" class="py-20 bg-slate-50 dark:bg-transparent">
+      <div class="max-w-7xl mx-auto px-6">
+        <h2 class="text-3xl font-bold mb-6">Reports & Insights</h2>
+        <p class="mb-6 text-slate-600 dark:text-slate-300">Interactive dashboards and monthly reports to measure growth and performance.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div class="p-6 rounded-xl bg-white dark:bg-[#081219] border dark:border-slate-800 shadow-sm">
+            <h4 class="font-semibold mb-2">Monthly Performance</h4>
+            <p class="text-sm">Key KPIs, conversions, and engagement metrics snapshot.</p>
+          </div>
+          <div class="p-6 rounded-xl bg-white dark:bg-[#081219] border dark:border-slate-800 shadow-sm">
+            <h4 class="font-semibold mb-2">Campaign Analytics</h4>
+            <p class="text-sm">Breakdown by channel with recommendations for optimization.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="py-20">
+      <div class="max-w-7xl mx-auto px-6">
+        <h2 class="text-3xl font-bold mb-6">About Us</h2>
+        <p class="text-slate-700 dark:text-slate-300 max-w-3xl">Esla Media is a digital marketing agency dedicated to helping businesses in the Middle East grow through innovative strategies, creative design, and measurable results. Our mission is simple: deliver marketing that works.</p>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-20 bg-slate-50 dark:bg-transparent">
+      <div class="max-w-7xl mx-auto px-6">
+        <h2 class="text-3xl font-bold mb-6">Contact Us</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <form class="p-6 rounded-xl bg-white dark:bg-[#081219] border dark:border-slate-800 shadow-sm space-y-4">
+            <input class="w-full p-3 border rounded" placeholder="Name" />
+            <input class="w-full p-3 border rounded" placeholder="Email" />
+            <input class="w-full p-3 border rounded" placeholder="Phone" />
+            <textarea class="w-full p-3 border rounded" rows="4" placeholder="Message"></textarea>
+            <div class="flex gap-3">
+              <button class="px-5 py-3 bg-gradient-to-r from-[#0056D6] to-[#00B4FF] text-white rounded">Send Message</button>
+              <button class="px-5 py-3 border rounded">Call Us</button>
+            </div>
+          </form>
+          <div class="p-6 rounded-xl bg-white dark:bg-[#081219] border dark:border-slate-800 shadow-sm">
+            <h4 class="font-semibold mb-2">Get in touch</h4>
+            <p class="text-sm mb-4">Phone: +20 123 456 7890</p>
+            <p class="text-sm mb-4">Email: info@eslamedia.com</p>
+            <p class="text-sm">Address: Cairo, Egypt</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="py-8 mt-12 border-t border-slate-100 dark:border-slate-800">
+    <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-4">
+      <div class="text-sm">© {year} Esla Media. All rights reserved.</div>
+      <div class="flex gap-4">
+        <a href="#" aria-label="Facebook">FB</a>
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="LinkedIn">LI</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelector('footer div').innerText = '© ' + new Date().getFullYear() + ' Esla Media. All rights reserved.';
+    const themeToggle = document.getElementById('themeToggle');
+    themeToggle.addEventListener('click', () => {
+      const html = document.documentElement;
+      if (html.getAttribute('data-theme') === 'dark') {
+        html.setAttribute('data-theme', 'light');
+        document.body.classList.remove('dark');
+      } else {
+        html.setAttribute('data-theme', 'dark');
+        document.body.classList.add('dark');
+      }
+    });
+    const langToggle = document.getElementById('langToggle');
+    langToggle.addEventListener('click', () => {
+      alert('Language toggle clicked — in final site this will switch to Arabic (RTL) version).');
+    });
+  </script>
+</body>
+</html>
